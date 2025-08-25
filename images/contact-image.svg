@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300">
+  <!-- Definições de gradientes e filtros -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f9fa" />
+      <stop offset="100%" stop-color="#e9ecef" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  
+  <!-- Fundo principal -->
+  <rect width="500" height="300" fill="url(#bg-gradient)" rx="10" ry="10" />
+  
+  <!-- Elementos de contato -->
+  <!-- Envelope (e-mail) -->
+  <rect x="100" y="80" width="300" height="180" rx="5" ry="5" fill="#0077b6" opacity="0.9" filter="url(#shadow)" />
+  <path d="M100,80 L250,180 L400,80" stroke="#fff" stroke-width="2" fill="none" />
+  <path d="M100,260 L200,160 M400,260 L300,160" stroke="#fff" stroke-width="2" fill="none" />
+  
+  <!-- Círculo de telefone -->
+  <circle cx="250" cy="60" r="40" fill="#0096c7" opacity="0.9" filter="url(#shadow)" />
+  <path d="M230,60 Q230,45 245,45 Q260,45 260,60 Q260,75 245,75 Q230,75 230,60" stroke="#fff" stroke-width="2" fill="none" />
+  <path d="M260,60 Q270,60 270,70" stroke="#fff" stroke-width="2" fill="none" />
+  
+  <!-- Ícones de redes sociais -->
+  <circle cx="150" cy="60" r="20" fill="#00b4d8" opacity="0.9" filter="url(#shadow)" />
+  <path d="M145,55 L155,55 M145,60 L155,60 M145,65 L155,65" stroke="#fff" stroke-width="1.5" />
+  
+  <circle cx="350" cy="60" r="20" fill="#48cae4" opacity="0.9" filter="url(#shadow)" />
+  <path d="M345,55 L355,65 M345,65 L355,55" stroke="#fff" stroke-width="1.5" />
+  
+  <!-- Texto dentro do envelope -->
+  <text x="250" y="150" font-family="Arial" font-size="16" fill="#fff" text-anchor="middle">Entre em contato</text>
+  <text x="250" y="175" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">contato@capitalstrategy.com</text>
+  <text x="250" y="195" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">+55 (11) 1234-5678</text>
+</svg>

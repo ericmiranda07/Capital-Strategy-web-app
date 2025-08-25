@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+  <!-- Definições de ícones para reutilização -->
+  <defs>
+    <!-- Ícone de Empresa -->
+    <symbol id="icon-empresa" viewBox="0 0 100 100">
+      <path d="M85,85H15V25H40V15H60V25H85V85z" fill="none" stroke="currentColor" stroke-width="4"/>
+      <line x1="15" y1="35" x2="85" y2="35" stroke="currentColor" stroke-width="4"/>
+      <line x1="15" y1="55" x2="85" y2="55" stroke="currentColor" stroke-width="4"/>
+      <line x1="35" y1="35" x2="35" y2="85" stroke="currentColor" stroke-width="4"/>
+      <line x1="65" y1="35" x2="65" y2="85" stroke="currentColor" stroke-width="4"/>
+      <rect x="45" y="15" width="10" height="10" fill="currentColor"/>
+    </symbol>
+    
+    <!-- Ícone de Imóveis -->
+    <symbol id="icon-imoveis" viewBox="0 0 100 100">
+      <path d="M15,85V40L50,15L85,40V85H15z" fill="none" stroke="currentColor" stroke-width="4"/>
+      <rect x="40" y="55" width="20" height="30" fill="none" stroke="currentColor" stroke-width="3"/>
+      <line x1="50" y1="55" x2="50" y2="85" stroke="currentColor" stroke-width="2"/>
+      <path d="M35,40 L65,40" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    
+    <!-- Ícone de Investimentos -->
+    <symbol id="icon-investimentos" viewBox="0 0 100 100">
+      <path d="M15,85 L15,35 L35,35 L35,85 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M40,85 L40,25 L60,25 L60,85 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M65,85 L65,45 L85,45 L85,85 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M10,50 L90,15" stroke="currentColor" stroke-width="3" stroke-dasharray="5,3" stroke-linecap="round"/>
+      <circle cx="90" cy="15" r="5" fill="currentColor"/>
+    </symbol>
+    
+    <!-- Ícone de Família -->
+    <symbol id="icon-familia" viewBox="0 0 100 100">
+      <circle cx="50" cy="30" r="15" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="25" cy="25" r="10" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="75" cy="25" r="10" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M50,45 L50,85" stroke="currentColor" stroke-width="3"/>
+      <path d="M25,35 L25,70" stroke="currentColor" stroke-width="3"/>
+      <path d="M75,35 L75,70" stroke="currentColor" stroke-width="3"/>
+      <path d="M35,60 L65,60" stroke="currentColor" stroke-width="3"/>
+      <path d="M15,50 L35,50" stroke="currentColor" stroke-width="3"/>
+      <path d="M65,50 L85,50" stroke="currentColor" stroke-width="3"/>
+    </symbol>
+    
+    <!-- Ícone de Patrimônio -->
+    <symbol id="icon-patrimonio" viewBox="0 0 100 100">
+      <rect x="20" y="40" width="60" height="40" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M30,40 L30,20 L70,20 L70,40" stroke="currentColor" stroke-width="3" fill="none"/>
+      <rect x="40" y="50" width="20" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="50" cy="30" r="5" fill="currentColor"/>
+      <path d="M15,85 L85,85" stroke="currentColor" stroke-width="3"/>
+    </symbol>
+  </defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+  <!-- Definições de ícones para redes sociais -->
+  <defs>
+    <!-- Ícone LinkedIn -->
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="9" width="4" height="12" fill="currentColor"/>
+      <circle cx="4" cy="4" r="2" fill="currentColor"/>
+      <path d="M10 9h4v2h0.1c0.6-1 2-2 3.9-2 4 0 5 3 5 6v6h-4v-5.3c0-1.5-0.5-2.7-2-2.7-1.9 0-2 1.8-2 2.7V21h-4V9z" fill="currentColor"/>
+    </symbol>
+    
+    <!-- Ícone Instagram -->
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+    </symbol>
+    
+    <!-- Ícone Facebook -->
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
